@@ -1,0 +1,27 @@
+#payment_mode{
+    width: 50%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+}
+
+@media only screen and (max-width: 425px) {
+    #payment_mode{
+        width: 100%;
+    }
+
+}
+
+#commodity_mode{
+    width: 95%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+}
+
+@media only screen and (max-width: 425px) {
+
+    #commodity_mode{
+        width: 100%;
+    }
+}

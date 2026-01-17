@@ -1,0 +1,12 @@
+.header-name{
+    font-family: 'Bebas Neue', 'cursive';
+      font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        padding-top:0.7rem ;
+        font-size: 2rem;
+}
+@media only screen and (max-width: 425px) {
+    .header-name{
+        display: none !important;
+    }
+}
